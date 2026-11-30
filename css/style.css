@@ -100,3 +100,119 @@ h2 + p {
 legend ~ label {
     font-weight: 600;
 }
+
+/* ==========================================
+   ATTRIBUTE SELECTORS
+========================================== */
+
+/* ---------- Forms ---------- */
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    border: 2px solid #1f5fa8;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+/* Abbreviations with tooltips */
+
+abbr[title] {
+    cursor: help;
+    text-decoration: underline dotted;
+}
+
+/* All types of buttons */
+
+[class*="btn"] {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+/* ==========================================
+   PSEUDO-ELEMENTS
+========================================== */
+
+/* ---------- Link icons ---------- */
+
+a[href^="https"]::after {
+    content: " ↗";
+}
+
+a[href^="mailto"]::before {
+    content: "✉ ";
+}
+
+a[href^="tel"]::before {
+    content: "☎ ";
+}
+
+a[download]::before {
+    content: "⬇ ";
+}
+
+/* ---------- Heading decorations ---------- */
+
+h2::before {
+    content: "// ";
+    color: hsl(37, 91%, 55%);
+}
+
+/* First line after each h2 */
+
+h2 + p::first-line {
+    font-weight: 600;
+}
+/* ==========================================
+   PSEUDO-CLASSES
+========================================== */
+
+/* ---------- Link states ---------- */
+
+a:link {
+    color: #1f5fa8;
+}
+
+a:visited {
+    color: #6a3fa0;
+}
+
+a:hover {
+    color: hsl(37, 91%, 45%);
+    text-decoration: underline;
+}
+
+a:active {
+    color: #b03a2e;
+}
+
+/* ---------- Button hover ---------- */
+
+.btn:hover {
+    background-color: #174a84;
+}
+
+.btn-secondary:hover {
+    background-color: #445566;
+}
+.card:hover {
+    background-color: #e8eef6;
+}
+/* ---------- Positions ---------- */
+
+/* First step of every ordered list */
+
+ol li:first-child {
+    font-weight: 600;
+}
+
+/* Striped table rows */
+
+tbody tr:nth-child(even) {
+    background-color: #eef2f7;
+}
+a[href$=".html"]::after {
+    content: " →";
+}
