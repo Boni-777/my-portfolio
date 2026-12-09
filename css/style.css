@@ -584,3 +584,127 @@ dl {
 dd {
     margin-left: 0;
 }
+/* ==========================================
+   Lab 26: Responsive Design
+========================================== */
+
+/* Prevent images from exceeding their containers */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Allow fieldsets to shrink on smaller screens */
+fieldset {
+    min-width: 0;
+}
+
+/* Prevent form controls from overflowing */
+select,
+textarea {
+    max-width: 100%;
+}
+
+/* Allow wide tables to scroll inside their containers */
+.table-wrap {
+    overflow-x: auto;
+}
+/* ==========================================
+   Lab 26: Media Queries
+========================================== */
+
+/* TABLET: 900px and below */
+@media (max-width: 900px) {
+
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* PHONE: 600px and below */
+@media (max-width: 600px) {
+
+    /* Stack the header vertically */
+    header {
+        flex-direction: column;
+    }
+
+    /* Centre the hero text */
+    .hero-text,
+    .hero-text h1,
+    .hero-text .tagline {
+        text-align: center;
+    }
+
+    /* Reduce the main heading size */
+    h1 {
+        font-size: 2rem;
+    }
+
+    /* Display projects and skills in one column */
+    .project-grid,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Remove floating from project screenshots */
+    .screenshot {
+        float: none;
+        width: 100%;
+        margin: 0 0 1rem;
+    }
+
+    /* Reduce section and aside padding */
+    section,
+    aside {
+        padding: 1rem;
+    }
+
+    /* Make navigation links smaller */
+    nav a {
+        padding: 0.3rem 0.6rem;
+        font-size: 0.8rem;
+    }
+
+    /* Stack footer items vertically */
+    footer {
+        flex-direction: column;
+    }
+
+}
+/* ==========================================
+   Lab 26: Automatic Dark Mode
+========================================== */
+
+@media (prefers-color-scheme: dark) {
+
+    :root {
+        --primary: #6ea8ff;
+        --text: #e4e9f0;
+        --muted: #a9b6c6;
+        --bg: #0f1722;
+        --surface: #1b2635;
+        --border: #2c3a4d;
+        --overlay: rgba(15, 23, 34, 0.9);
+        --glow: #3a2e17;
+    }
+
+    mark {
+        color: var(--text);
+    }
+
+}
+/* ==========================================
+   Lab 26: Your Turn - Touch-Friendly Controls
+========================================== */
+
+@media (pointer: coarse) {
+
+    .btn,
+    nav a {
+        min-height: 44px;
+    }
+
+}
