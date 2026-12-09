@@ -275,9 +275,15 @@ footer {
     text-align: center;
     padding: 1.5rem 1rem;
     margin-top: 3rem;
-
     background-color: #22313f;
     color: rgba(255, 255, 255, 0.8);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+footer p {
+    margin: 0.25rem 0;
 }
 dialog::backdrop {
     background-color: rgba(11, 45, 85, 0.6);
@@ -431,6 +437,9 @@ body > nav {
     text-align: center;
     padding: 0.5rem;
     z-index: 100;
+     display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
 }
 /* ---------- Part B: Fixed Back to Top Button ---------- */
 
@@ -473,4 +482,52 @@ a.back-to-top {
     background-color: white;
     border: 1px solid #d5dde8;
     text-align: center;
+}
+/* ==========================================
+   Lab 23: Flexbox
+========================================== */
+
+/* ---------- Header Flexbox ---------- */
+
+header {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+#logo,
+header img {
+    margin: 0;
+}
+
+.hero-text,
+.hero-text h1,
+.hero-text .tagline {
+    text-align: left;
+}
+
+.hero-text h1 {
+    margin: 0 0 0.5rem;
+}
+/* ---------- Contact links ---------- */
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+.contact-links p {
+    margin: 0;
+    padding: 0.4rem 0.8rem;
+    background-color: white;
+    border: 1px solid #d5dde8;
+}
+/* ---------- Lab 23: Skill Levels as Flex Rows ---------- */
+.skill-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
 }
