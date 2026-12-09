@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
+    <header id="top">
     <canvas id="logo" width="120" height="120">Bontu Bekele logo</canvas>
     <h1>Bontu Bekele</h1>
     <img src="images/profile%20picture.png" alt="Portrait of Bontu Bekele smiling" title="Bontu Bekele" width="200" height="200">
@@ -36,6 +36,7 @@
         Close
     </button>
 </dialog>
+</header>
    <nav>
     <a href="#about">About</a>
     <a href="#inspire">What inspires Me</a>
@@ -45,7 +46,6 @@
     <a href="#contact">Contact</a>
     <a href="projects.html">All Projects</a>
    </nav>
-   </header>
    <main>
     <section id="about">
    <h2>About Me</h2>
@@ -135,15 +135,35 @@
 </section>
 <section id="projects">
    <h2>Projects</h2>
-   <article class="card">
-   <h3>Simple Calculator</h3>
-   <img src="images/project-calculator.png" alt="Screenshot of the calculator showing 12 + 30 = 42"
-                                  width="400" height="250">
-   <p>A calculator that adds, subtracts, multiplies and divides.</p>
+   <article id="java-calculator" class="card">
+                <h3> Java Calculator Project</h3>
+                <figure>
+            <img class="screenshot" src="images/Java Calculator runned (1).png" width="400" height="250"
+            alt="Advanced Java Calculator running in Command Prompt">
+          <figcaption>
+        Advanced Java Calculator demonstrating a successful addition calculation.
+           </figcaption>
+           </figure>
+                <p>
+                    A menu-driven calculator application developed using Java. It performs
+                    basic arithmetic and scientific calculations, supports input validation
+                    and exception handling, and saves calculation history to a file.
+                </p>
    </article>
-   <article class="card">
-   <h3>Library Management System</h3>
-   <p>A console program for borrowing and returning books.</p>
+  <article id="dsa-practice" class="card">
+                <h3>1. Data Structures and Algorithms (DSA) Practice</h3>
+                <figure>
+       <img class="screenshot" src="images/Leetcode_test.png" width="400" height="250"
+         alt="LeetCode Add Two Numbers problem showing accepted test results">
+       <figcaption>
+        Solving linked list problems on LeetCode.
+       </figcaption>
+       </figure>
+                <p>
+                    A collection of Python programming solutions and exercises focused on
+                    developing problem-solving skills and understanding Data Structures
+                    and Algorithms.
+                </p>
    </article>
    <article class="card">
    <h3>Loan management system</h3>
@@ -152,7 +172,9 @@
    <article>
    <h3>First Program</h3>
    <p>The first thing I wrote in Python was <code>print("Hello, World!")</code>. Later I wrote this loop:</p>
-   <pre><code>for i in range(3):
+   <pre>
+    # This loop prints a greeting three times, once for each value of i.
+    <code>for i in range(3):
        print("Hello", i)
    </code></pre>
    <p>The first thing I wrote in C++ was <code>cout &lt;&lt; "Hello, World!";</code>.
@@ -376,5 +398,6 @@
     chartCtx.fillText("JavaScript", 175, 146);
     chartCtx.fillText("C++", 240, 146);
 </script>
+<a href="#top" class="back-to-top">↑ Top</a>
 </body>
 </html>
