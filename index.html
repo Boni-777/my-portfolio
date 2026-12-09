@@ -71,75 +71,87 @@
    <p>My teacher always says <q>practice beats theory</q>, so I code every day.</p>
    <p>Book I am reading: <cite>Artificial Intelligence: The Last Invention or The End of Invention</cite> by Solomon Kassa</p>
    </aside>
-   <section id="skills">
-   <h2>Skills</h2>
-   <ul>
-    <li>Programming Languages
-        <ul>
-            <li>Python</li>
-            <li>C++</li>
-            <li>Java</li>
-        </ul>
-    </li>
-    <li>Web Development
-        <ul>
-            <li><abbr title="HyperText Markup Language">HTML</abbr></li>
-            <li><abbr title="Cascading Style Sheets">CSS</abbr> (learning)</li>
-            <li>JavaScript (next)</li>
-        </ul>
-    </li>
-    <li>Soft Skills
-        <ul>
-            <li>Teamwork</li>
-            <li>Presenting</li>
-        </ul>
-    </li>
-</ul>
-<h3>Skill Levels</h3>
-
-<p class="skill-row">
-    <label for="lvl-html">HTML</label>
-    <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
-</p>
-
-<p class="skill-row">
-    <label for="lvl-python">Python</label>
-    <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
-</p>
-
-<p class="skill-row">
-    <label for="lvl-js">JavaScript</label>
-    <meter id="lvl-js" value="0.2" min="0" max="1"
-           low="0.3" high="0.7" optimum="1">20%</meter>
-</p>
-<p class="skill-row">
-    <label for="lvl-cpp">C++</label>
-    <meter id="lvl-cpp" value="0.6" min="0" max="1">60%</meter>
-</p>
-<h3>Skills Bar Chart</h3>
-<canvas id="skillsChart" width="300" height="150">
-    Bar chart showing my skill levels
-</canvas>
-<h3>My Learning Roadmap</h3>
-<ol type="1">
-    <li>HTML structure and content</li>
-    <li>CSS layout and design</li>
-    <li>JavaScript and the DOM</li>
-    <li>PHP and databases</li>
-    <li>Deploy my portfolio online</li>
-</ol>
-<h3>Tools I Use</h3>
-<dl>
-<dt>VS Code</dt>
-<dd>The code editor I use for every lab.</dd>
-<dt>Chrome DevTools</dt>
-<dd>Inspects the HTML of any page and helps me find mistakes.</dd>
-<dt>Git and GitHub</dt>
-<dd>Saves versions of my code and shares my projects online.</dd>
-</dl>
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+        <!-- BLOCK 1: Skills List -->
+        <div>
+            <ul>
+                <li>Programming Languages
+                    <ul>
+                        <li>Python</li>
+                        <li>C++</li>
+                        <li>Java</li>
+                    </ul>
+                </li>
+                <li>Web Development
+                    <ul>
+                        <li><abbr title="HyperText Markup Language">HTML</abbr></li>
+                        <li><abbr title="Cascading Style Sheets">CSS</abbr> (learning)</li>
+                        <li>JavaScript (next)</li>
+                    </ul>
+                </li>
+                <li>Soft Skills
+                    <ul>
+                        <li>Teamwork</li>
+                        <li>Presenting</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+        <!-- BLOCK 2: Skill Levels and Bar Chart -->
+        <div>
+            <h3>Skill Levels</h3>
+            <p class="skill-row">
+                <label for="lvl-html">HTML</label>
+                <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
+            </p>
+            <p class="skill-row">
+                <label for="lvl-python">Python</label>
+                <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
+            </p>
+            <p class="skill-row">
+                <label for="lvl-js">JavaScript</label>
+                <meter id="lvl-js" value="0.2" min="0" max="1"
+                       low="0.3" high="0.7" optimum="1">20%</meter>
+            </p>
+            <p class="skill-row">
+                <label for="lvl-cpp">C++</label>
+                <meter id="lvl-cpp" value="0.6" min="0" max="1">60%</meter>
+            </p>
+            <h3>Skills Bar Chart</h3>
+            <canvas id="skillsChart" width="300" height="150">
+                Bar chart showing my skill levels
+            </canvas>
+        </div>
+        <!-- BLOCK 3: Learning Roadmap -->
+        <div>
+            <h3>My Learning Roadmap</h3>
+            <ol type="1">
+                <li>HTML structure and content</li>
+                <li>CSS layout and design</li>
+                <li>JavaScript and the DOM</li>
+                <li>PHP and databases</li>
+                <li>Deploy my portfolio online</li>
+            </ol>
+        </div>
+        <!-- BLOCK 4: Tools I Use -->
+        <div>
+            <h3>Tools I Use</h3>
+            <dl>
+                <dt>VS Code</dt>
+                <dd>The code editor I use for every lab.</dd>
+                <dt>Chrome DevTools</dt>
+                <dd>Inspects the HTML of any page and helps me find mistakes.</dd>
+                <dt>Git and GitHub</dt>
+                <dd>Saves versions of my code and shares my projects online.</dd>
+            </dl>
+        </div>
+    </div>
 </section>
 <section id="projects">
    <h2>Projects</h2>
+   <div class="project-grid">
    <article id="java-calculator" class="card">
                 <h3> Java Calculator Project <span class="badge">New</span></h3>
                 <figure>
@@ -174,6 +186,7 @@
    <h3>Loan management system</h3>
    <p>A program that manages loan granting organization's system.</p>
    </article>
+   </div>
    <article>
    <h3>First Program</h3>
    <p>The first thing I wrote in Python was <code>print("Hello, World!")</code>. Later I wrote this loop:</p>
