@@ -706,5 +706,170 @@ textarea {
     nav a {
         min-height: 44px;
     }
+}
+/* ==========================================
+   Lab 27: Transitions and Animations
+========================================== */
 
+/* Smooth button and navigation hover colours */
+.btn,
+nav a {
+    transition: background-color 0.3s ease;
+}
+
+/* Smooth project image opacity changes */
+.card img {
+    transition: opacity 0.3s ease;
+}
+/* Smooth project card movement and shadow */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Apply hover effect only to devices that support hovering */
+@media (hover: hover) {
+    .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    }
+}
+/* Header text fade-in animation */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-text {
+    animation: fadeUp 0.8s ease-out 0.2s both;
+}
+/* BB logo spins once */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#logo {
+    animation: spin 1s ease-out;
+}
+/* New badge pulse animation */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.badge {
+    animation: pulse 1.5s ease-in-out infinite;
+}
+/* ==========================================
+   Lab 27: Respect Reduced Motion Preferences
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+/* ==========================================
+   Lab 27: Your Turn - Back to Top Bounce
+========================================== */
+
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.back-to-top {
+    animation: bounce 1s ease-in-out infinite alternate;
+}
+/* ==========================================
+   FIX: Text Visibility and Project Table
+========================================== */
+
+/* Make normal text readable */
+body {
+    color: #243247;
+}
+
+main p,
+main li,
+main label,
+main dt,
+main dd,
+fieldset legend,
+section {
+    color: #243247;
+}
+
+/* Make form labels and legends visible */
+fieldset label,
+fieldset legend {
+    color: #243247;
+}
+
+/* Fix project summary table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #243247;
+}
+
+table th {
+    background-color: #243247;
+    color: #ffffff;
+    padding: 14px;
+}
+
+table td {
+    color: #243247;
+    background-color: #ffffff;
+    padding: 14px;
+    border: 1px solid #d5dde8;
+}
+
+/* Consistent alternate table rows */
+table tbody tr:nth-child(even) td {
+    background-color: #edf1f7;
+    color: #243247;
+}
+
+/* Keep project links visible */
+table a {
+    color: #2457a7;
+}
+
+table a:hover {
+    color: #f0a51b;
 }
