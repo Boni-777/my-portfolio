@@ -250,13 +250,12 @@ a[href$=".html"]:not(nav a)::after {
 ========================================== */
 
 /* ---------- Main content column ---------- */
-
 main {
-    max-width: 1200px;
+    width: 100%;
+    max-width: 900px;
     margin: 0 auto;
     padding: 0 1rem;
 }
-
 /* ---------- Header ---------- */
 header {
     text-align: center;
@@ -389,4 +388,29 @@ header .btn {
 
 .card:hover img {
     opacity: 1;
+}
+/* ==========================================
+Chapter 3 Part II
+========================================== */
+/* ---------- Lab 21: Float and overflow ---------- */
+.screenshot {
+float: left;
+width: 45%;
+margin: 0 1.5rem 1rem 0; /* space on the right and below, where the text is */
+}
+/* Stop later headings and details from wrapping around images */
+.card h3,
+.card details {
+    clear: both;
+}
+/* Make cards contain their floated images */
+.card {
+    overflow: auto;
+}
+/* ---------- Scrolling Code Box ---------- */
+pre {
+    background-color: #22313f;
+    color: #e4e9f0;
+    padding: 1rem;
+    overflow: auto;
 }
