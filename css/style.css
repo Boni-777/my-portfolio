@@ -8,6 +8,24 @@ Dark: #243247 (dark navy text)
 Accent: hsl(36, 90%, 55%) (warm orange)
 Light: #f5f7fb (light background)
 */
+/* ==========================================
+   LAB 25: CSS VARIABLES
+========================================== */
+
+:root {
+    --primary: #2457a7;
+    --primary-dark: #243247;
+    --accent: hsl(36, 90%, 55%);
+    --text: #243247;
+    --muted: #5a6b7d;
+    --bg: #f5f7fb;
+    --surface: white;
+    --border: #d5dde8;
+    --overlay: rgba(255, 255, 255, 0.88);
+    --glow: #fff3dc;
+    --space: 1rem;
+    --radius: 0.5rem;
+}
 /* ---------- Reset ---------- */
 
 * {
@@ -25,7 +43,7 @@ h1, h2, h3 {
 body {
     margin: 0;
     background-color: #f5f7fb;
-    color: #243247;
+    color: var(--text);
     font-family: 'Poppins', Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
@@ -50,11 +68,11 @@ h3 {
 .tagline {
     text-align: center;
     font-size: 1.2rem;
-    color: #5a6b7d;
+   color: var(--muted);
     letter-spacing: 1px;
 }
 .btn {
-    background-color: #1f5fa8;
+    background-color: var(--primary);
     background-image: linear-gradient(135deg, #2457a7, #174a84);
     color: white;
     font-family: inherit;
@@ -63,21 +81,23 @@ h3 {
     cursor: pointer;
     padding: 0.6rem 1.2rem;
     margin: 0.5rem 0.25rem 0 0;
+    border-radius: var(--radius);
 }
 .btn-secondary {
     background-color: #5a6b7d;
 }
 .card {
-    background-color: white;
+    background-color: var(--surface);
     padding: 1rem 1.5rem;
     margin: 1rem 0;
-    border: 1px solid #d5dde8;
-    border-left: 4px solid hsl(37, 91%, 55%);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
     position: relative;
     overflow: auto;
+    border-radius: var(--radius);
 }
 a {
-    color: #1f5fa8;
+    color: var(--primary);
     text-decoration: none;
 }
 blockquote {
@@ -93,10 +113,7 @@ mark {
 /* ---------- Contact ---------- */
 #contact {
     background-image:
-        linear-gradient(
-            rgba(255, 255, 255, 0.88),
-            rgba(255, 255, 255, 0.88)
-        ),
+        var(--overlay),
         url("../images/contact-bg.jpg");
 
     background-size: cover;
@@ -110,7 +127,7 @@ nav a {
     display: inline-block;
     padding: 0.5rem 1rem;
     margin: 0.25rem;
-    border: 2px solid #1f5fa8;
+    border: 2px solid var(--primary);
 
     font-weight: 600;
     text-transform: uppercase;
@@ -119,7 +136,7 @@ nav a {
 
 /* child: only paragraphs directly inside a card */
 .card > p {
-    color: #5a6b7d;
+    color: var(--muted);
 }
 
 /* adjacent sibling: the first paragraph after each section heading */
@@ -143,10 +160,12 @@ input[type="number"],
 input[type="date"],
 select,
 textarea {
-    border: 2px solid #1f5fa8;
+    border: 2px solid var(--primary);
     font-family: inherit;
     font-size: 1rem;
     padding: 0.4rem;
+    background-color: var(--surface);
+color: var(--text);
 }
 
 /* Abbreviations with tooltips */
@@ -188,7 +207,7 @@ a[download]::before {
 
 h2::before {
     content: "// ";
-    color: hsl(37, 91%, 55%);
+    color: var(--accent);
 }
 
 /* First line after each h2 */
@@ -203,7 +222,7 @@ h2 + p::first-line {
 /* ---------- Link states ---------- */
 
 a:link {
-    color: #1f5fa8;
+    color: var(--primary);
 }
 
 a:visited {
@@ -256,7 +275,7 @@ main {
     width: 100%;
     max-width: 900px;
     margin: 0 auto;
-    padding: 0 1rem;
+    padding: 0 var(--space);
 }
 /* ---------- Header ---------- */
 header {
@@ -264,7 +283,7 @@ header {
     padding: 2rem 1rem;
 
     background-image: url("../images/pattern.png"),
-                      linear-gradient(135deg, #1f5fa8, #0b2d55);
+                      linear-gradient(135deg, var(--primary), var(--primary-dark));
 
     color: white;
 }
@@ -319,8 +338,8 @@ aside {
     padding: 1.5rem;
 }
 aside {
-    border-left: 6px solid hsl(37, 91%, 55%);
-    background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
+    border-left: 6px solid var(--accent);
+    background-image: radial-gradient(circle at top left, var(--glow), var(--surface) 70%);
 }
 .card img,
 video {
@@ -335,7 +354,7 @@ iframe {
 fieldset {
     margin: 0 0 1rem;
     padding: 1rem;
-    border: 2px solid #d5dde8;
+    border: 2px solid var(--border);
 }
 /* ==========================================
    TABLES
@@ -344,12 +363,12 @@ fieldset {
 table {
     border-collapse: collapse;
     margin: 1rem 0;
-    background-color: white;
+    background-color: var(--surface);
 }
 
 th,
 td {
-    border: 1px solid #c5d0de;
+    border: 1px solid var(--border);
     padding: 0.5rem 0.75rem;
 }
 
@@ -386,7 +405,7 @@ nav a:link,
 }
 
 header .btn {
-    background-color: hsl(37, 91%, 55%);
+    background-color: var(--accent);
     background-image: none;
     color: #22313f;
 }
@@ -433,7 +452,7 @@ pre {
 body > nav {
     position: sticky;
     top: 0;
-    background-color: #0b2d55;
+    background-color: var(--primary-dark);
     text-align: center;
     padding: 0.5rem;
     z-index: 100;
@@ -447,7 +466,7 @@ a.back-to-top {
     position: fixed;
     bottom: 1.5rem;
     right: 1.5rem;
-    background-color: hsl(37, 91%, 55%);
+    background-color: var(--accent);
     color: #22313f;
     padding: 0.5rem 1rem;
     font-weight: 600;
@@ -458,7 +477,7 @@ a.back-to-top {
     position: absolute;
     top: 0.75rem;
     right: 0.75rem;
-    background-color: hsl(37, 91%, 55%);
+    background-color: var(--accent);
     color: #22313f;
     font-size: 0.75rem;
     padding: 0.2rem 0.6rem;
@@ -479,9 +498,10 @@ a.back-to-top {
     width: 90%;
     max-width: 420px;
     padding: 2rem;
-    background-color: white;
-    border: 1px solid #d5dde8;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
     text-align: center;
+    border-radius: var(--radius);
 }
 /* ==========================================
    Lab 23: Flexbox
@@ -522,8 +542,9 @@ header img {
 .contact-links p {
     margin: 0;
     padding: 0.4rem 0.8rem;
-    background-color: white;
-    border: 1px solid #d5dde8;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
 }
 /* ---------- Lab 23: Skill Levels as Flex Rows ---------- */
 .skill-row {
